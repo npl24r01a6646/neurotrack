@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-[#F4F7FA]">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEUROTRACK | AI-Assisted Longitudinal Brain Tumor Review & Change Intelligence System</title>
+  <meta name="description" content="AI-assisted longitudinal brain tumor review and change intelligence workstation for neuro-radiologists and neuro-oncologists.">
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#EFF8FF',
+              100: '#D1E9FF',
+              200: '#B2DDFF',
+              500: '#1570EF',
+              600: '#175CD3',
+              700: '#1849A9',
+            },
+            tealAccent: {
+              50: '#F0FDF9',
+              100: '#CCFBEF',
+              500: '#0E9384',
+              600: '#0B7A6E',
+            },
+            success: {
+              50: '#ECFDF3',
+              100: '#D1FADF',
+              500: '#12B76A',
+              600: '#039855',
+            },
+            warning: {
+              50: '#FFFAEB',
+              100: '#FEF0C7',
+              500: '#F79009',
+              600: '#DC6803',
+            },
+            critical: {
+              50: '#FEF3F2',
+              100: '#FEE4E2',
+              500: '#F04438',
+              600: '#D92D20',
+            },
+            darkSidebar: '#101828',
+            surfaceBg: '#F4F7FA',
+            cardBg: '#FFFFFF',
+            txtPrimary: '#101828',
+            txtSecondary: '#667085',
+            borderSubtle: '#E4E7EC',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          boxShadow: {
+            card: '0 1px 3px 0 rgba(16, 24, 40, 0.07), 0 1px 2px 0 rgba(16, 24, 40, 0.04)',
+            cardHover: '0 4px 12px -2px rgba(16, 24, 40, 0.08), 0 2px 6px -2px rgba(16, 24, 40, 0.04)',
+            modal: '0 20px 24px -4px rgba(16, 24, 40, 0.12), 0 8px 8px -4px rgba(16, 24, 40, 0.04)',
+            drawer: '-8px 0 24px -4px rgba(16, 24, 40, 0.12)',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body class="h-full font-sans text-txtPrimary bg-surfaceBg antialiased selection:bg-brand-100 selection:text-brand-700 overflow-x-hidden">
+  <div id="app" class="min-h-full flex flex-col"></div>
+  
+  <!-- Main Application Script -->
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
